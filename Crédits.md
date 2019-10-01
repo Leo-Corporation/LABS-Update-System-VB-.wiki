@@ -1,5 +1,5 @@
 # Crédits
-Si vous voulez utiliser le system de mise à jour dans votre application, merci de créditer le projet, en indiquant dans le code le morceaux suivant pour les différents systèmes :
+Si vous voulez utiliser le système de mise à jour dans votre application, merci de créditer le projet, en indiquant dans le code le morceaux suivant pour les différents systèmes :
 ### LABS Update System
 Ajoutez dans le code :
 
